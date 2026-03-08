@@ -49,7 +49,7 @@ compression = st.sidebar.slider(
 st.sidebar.markdown("---")
 st.sidebar.info("Drag images below to reorder before converting.")
 
-# FILE UPLOAD
+# HEY THIS IS THE CODE FOR UPLOADING FILES
 uploaded_files = st.file_uploader(
 "📂 Upload Images",
 type=["jpg","jpeg","png"],
